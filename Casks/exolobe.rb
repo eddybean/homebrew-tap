@@ -19,9 +19,10 @@ cask "exolobe" do
 
   # The app is ad-hoc signed (no Apple Developer ID), so Gatekeeper would refuse
   # to open it while the quarantine attribute set on download is present.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Exolobe.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/Exolobe.app"],
+        writable_paths: "{{appdir}}/Exolobe.app"
   end
 
   # Recordings live in the folder chosen in the app's settings and are never removed here.
