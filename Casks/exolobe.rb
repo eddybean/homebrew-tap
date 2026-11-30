@@ -1,6 +1,6 @@
 cask "exolobe" do
-  version "0.3.3"
-  sha256 "f6f74d557fb80aea6d6670e9505b3fa9e4cd0cd6ae5c67d9c7e983398b7fe3e5"
+  version "0.4.3"
+  sha256 "c4f3d03bb13463bc9b382772a0e563137acbf70805f94fcb0aeac80f458c7148"
 
   url "https://github.com/eddybean/exolobe/releases/download/v#{version}/exolobe-#{version}-arm64.dmg"
   name "Exolobe"
